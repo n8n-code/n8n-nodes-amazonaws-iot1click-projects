@@ -1,0 +1,20 @@
+{
+  "node": "N8nDevAmazonawsIot1clickProjects",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": [
+    "Development"
+  ],
+  "resources": {
+    "primaryDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-amazonaws-iot1click-projects"
+      }
+    ],
+    "credentialDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-amazonaws-iot1click-projects?tab=readme-ov-file#credentials"
+      }
+    ]
+  }
+}
